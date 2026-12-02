@@ -1,0 +1,13 @@
+[
+  {
+    "id": "maintenance-window",
+    "project": "Network migration",
+    "title": "Maintenance window",
+    "summary": "The team is reviewing the schedule for the network migration.",
+    "nextStep": "Confirm the window with the task owner.",
+    "references": [
+      { "id": "slack:C000DEMO:1796169600.000100", "kind": "approval" },
+      { "id": "clickup:123456:demo-task-01", "kind": "record" }
+    ]
+  }
+]
